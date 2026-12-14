@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #A5B4DB;
+  --color-primary-dark: #7585B5;
+  --color-action: #6575A5;
+  --color-cloud: #E2E8FA;
+  --color-blush: #F3DDE8;
+  --color-page: #FAF9FE;
+  --color-ink: #454D68;
+  --color-muted: #6B7280;
+
+  --font-sans: "Nunito", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #FAF9FE;
+  color: #454D68;
+  font-family: "Nunito", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

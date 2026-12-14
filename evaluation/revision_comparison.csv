@@ -1,0 +1,13 @@
+metric,before_revision,after_revision,unit
+valid_alternatives,0,3,count
+valid_alternative_rate,0,100,percent
+budget_compliance_rate,66.67,100,percent
+validation_errors,7,0,count
+validation_warnings,14,22,count
+average_satisfaction,67.56,61.01,score
+average_minimum_satisfaction,61.90,44.05,score
+average_fairness,88.69,66.07,score
+average_must_visit_fulfillment,76.19,71.43,percent
+average_satisfaction_std,5.65,16.96,score
+average_scoring_coverage,100,100,percent
+average_estimated_cost,200333.33,174333.33,KRW

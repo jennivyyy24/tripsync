@@ -1,0 +1,27 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Local uploads
+uploads/
+
+# Raw experimental outputs
+backend/test_*_output.json
+backend/test_graph_metrics.json

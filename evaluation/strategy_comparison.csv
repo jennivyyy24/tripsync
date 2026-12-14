@@ -1,0 +1,4 @@
+strategy,is_valid,is_budget_compliant,cost_per_person,activity_count,average_satisfaction,minimum_satisfaction,fairness_score,must_visit_fulfillment,satisfaction_gap,satisfaction_std,scoring_coverage,member_a_satisfaction,member_b_satisfaction,warning_count
+balanced,1,1,96000,4,72.73,72.73,100,66.67,0,0,100,72.73,72.73,2
+budget_focused,1,1,93000,3,54.55,45.45,81.82,50,18.18,9.09,100,63.64,45.45,2
+must_visit_focused,1,1,96000,4,72.73,72.73,100,66.67,0,0,100,72.73,72.73,2
