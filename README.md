@@ -554,6 +554,18 @@ Balanced와 Must-visit-focused 일정안은 동일한 장소 구성을 생성하
 - Render: https://render.com/docs
 - Vercel: https://vercel.com/docs
 
+## 14. 프로젝트 산출물
+
+| 산출물 | 설명 |
+|---|---|
+| [요구사항 정의서](docs/requirements.md) | 기능적·비기능적 요구사항 및 시스템 제약사항 |
+| [개발 설계서](docs/system_design.md) | 시스템 아키텍처, 데이터베이스 및 AI 처리 구조 |
+| [테스트 문서](docs/testing.md) | 주요 기능 및 예외 처리 테스트 |
+| [시스템 한계 및 개선 방향](docs/system_limitations.md) | 현재 시스템의 한계 및 향후 개선 방향 |
+| [실험 개요](evaluation/experiment_summary.md) | 실험 목적, 조건 및 평가 방법 |
+| [실험 결과 분석](evaluation/results_discussion.md) | 정량적 평가 결과 및 분석 |
+| [데이터베이스 스키마](backend/schema.sql) | 데이터베이스 테이블 및 제약 조건 정의 |
+
 ---
 
 ## 결론
@@ -561,3 +573,4 @@ Balanced와 Must-visit-focused 일정안은 동일한 장소 구성을 생성하
 TripSync는 AI 기반 여행 일정 생성과 서버 기반 제약 조건 검증, 정량적 평가 및 사용자 중심 의사결정을 하나의 풀스택 웹 애플리케이션으로 통합한 프로젝트이다.
 
 단순히 여행 일정을 자동으로 생성하는 것을 넘어, 구성원 간의 의견 차이와 예산 제약을 분석하고 각 일정안의 장단점 및 타협 요소를 제공함으로써 합리적인 그룹 의사결정을 지원하고자 하였다.
+
